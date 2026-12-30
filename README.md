@@ -6,3 +6,4 @@ SQL · Excel · Power Query · Power BI · DAX
 
 ## Dự án
 - [Chelsea FC 2024/25](https://github.com/minhquan1206/chelsea-24-25): phân tích phong độ cả mùa giải bằng Excel, Power Query, Power BI
+- [Logistics Analytics](https://github.com/minhquan1206/logistic): pipeline từ dữ liệu thô đến SQL view bằng Python và SQLite, phân tích biên lợi nhuận nhiên liệu, SLA kho và hiệu suất đội xe
